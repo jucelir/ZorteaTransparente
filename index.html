@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17356d"><meta name="description" content="Consulte dados e registros oficiais da Câmara Municipal de Zortéa-SC.">
+  <title>Zortéa em dados — Câmara Municipal</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="#inicio"><span class="mark">Z</span><span>Zortéa em dados</span></a><span class="official">Fonte: Câmara Municipal</span></header>
+<main id="inicio" class="wrap">
+  <section class="hero"><p class="eyebrow">Câmara Municipal · Zortéa, Santa Catarina</p><h1>O que está registrado sobre cada vereador?</h1><p>Veja propostas, presença e votos com links para os registros oficiais. Quando a Câmara não publica dados suficientes para confirmar um número, isso aparece como informação indisponível — não como zero.</p><p class="updated" id="updated"></p></section>
+  <section class="summary" id="summary" aria-label="Resumo"></section>
+  <section class="section"><div class="section-head"><div><h2>Encontre um vereador</h2><p>Os totais são contagens de registros da Câmara; coautorias aparecem para cada autor cadastrado.</p></div><label class="search"><span>Nome do vereador</span><input id="person-search" type="search" placeholder="Ex.: Mateus" autocomplete="off"></label></div><div id="council" class="grid"></div></section>
+  <section class="section requests"><p class="eyebrow">Pedidos em ruas e bairros</p><h2>O que foi pedido para sua região?</h2><p class="section-copy">Busque uma palavra que apareça no registro — por exemplo, o nome de uma rua ou bairro.</p><form id="request-form"><label for="location">Rua ou bairro</label><div class="input-row"><input id="location" type="search" placeholder="Ex.: Rua Alceu Bortoli" autocomplete="off"><button>Buscar</button></div></form><div id="request-results" aria-live="polite"></div><p class="notice"><strong>Importante:</strong> pedido repetido não prova que a Prefeitura ignorou o primeiro. O site mostra registros da Câmara; não confirma se cada pedido foi atendido. Os temas são agrupamentos aproximados por palavras do texto, não categorias oficiais.</p></section>
+  <section class="section notes"><div><h2>Como ler estes dados</h2><p>“Primeiro autor” é o nome que a Câmara lista primeiro. “Coautor” é outro autor no mesmo registro. Uma matéria pode aparecer em mais de um perfil.</p></div><div><h2>Presença e votação</h2><p id="data-limit"></p></div></section>
+  <section class="sources"><h2>Fontes oficiais</h2><ul><li><a id="source-members" target="_blank" rel="noopener">Cadastro e mandatos</a></li><li><a id="source-matters" target="_blank" rel="noopener">Pesquisa de matérias</a></li><li><a id="source-attendance" target="_blank" rel="noopener">Relatório de presença</a></li><li><a id="source-votes" target="_blank" rel="noopener">Consulta de votações nominais</a></li><li><a href="https://www.zortea.sc.leg.br/" target="_blank" rel="noopener">Portal da Câmara Municipal de Zortéa</a></li></ul></section>
+</main><footer>Informação pública com atribuição às fontes oficiais.</footer><script src="app.js"></script>
+</body></html>
